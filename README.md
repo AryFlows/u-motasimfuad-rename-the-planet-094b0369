@@ -1,8 +1,8 @@
 # Frost Rename Planet
 
-![Competition](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369.svg)
-![Rank](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/AryFlows/u-motasimfuad-rename-the-planet-094b0369/rank.svg)
-![Reward](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/AryFlows/u-motasimfuad-rename-the-planet-094b0369/reward.svg)
+[![make.fun · u-motasimfuad-rename-the-planet-094b0369](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+[![rank](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/AryFlows/u-motasimfuad-rename-the-planet-094b0369/rank.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+[![reward](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/AryFlows/u-motasimfuad-rename-the-planet-094b0369/reward.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
 
 A make.fun entry for **Rename the Planet** (`u-motasimfuad-rename-the-planet-094b0369`).
 
